@@ -35,4 +35,4 @@ All public samples use invented data only.
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/your-profile)
+[LinkedIn](https://www.linkedin.com/in/julian-chang-85aa7218b/)
