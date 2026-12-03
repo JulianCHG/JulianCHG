@@ -9,10 +9,10 @@ I build practical Excel tools for HR, and I use AI (Grok Bot and Claude Code) to
 **1. [Daily overtime tracker](https://github.com/JulianCHG/hr-overtime-tracker)**
 Moved OT checks from occasional to daily, and avoided a vendor purchase.
 
-**2. Salary proposal tool** *(coming soon)*
+**2. [Salary proposal tool](https://github.com/JulianCHG/hr-salary-proposal-tool)**
 Built and implemented. It scores candidate fit against a job description, places a suggested offer in sample market ranges, compares it with the current package, and produces a one-page proposal.
 
-**3. HR reporting dashboard** *(coming soon)*
+**3. [HR reporting dashboard](https://github.com/JulianCHG/hr-reporting-dashboard)**
 Automates overtime, work-hour, leave and absence reports, saving 2-3 hours a week on the weekly report and at least 4-5 hours each on the monthly and quarterly reports.
 
 **4. AI-assisted HR workflow**
