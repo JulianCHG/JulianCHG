@@ -4,6 +4,8 @@ Global HR specialist, based in Taipei, Taiwan.
 
 I build practical Excel tools for HR, and I use AI (Grok Bot and Claude Code) to automate reporting and day-to-day HR work.
 
+All project repos use fictional sample data only, with no real employee, candidate or company data.
+
 ## Projects
 
 **1. [Daily overtime tracker](https://github.com/JulianCHG/hr-overtime-tracker)**
