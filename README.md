@@ -22,12 +22,15 @@ A small Grok Bot + Claude Code setup that helps automate recurring HR reporting.
 
 All public samples use invented data only.
 
+**5. [Ask Desk](https://github.com/JulianCHG/ask-desk)**
+A personal project built with AI: a local Q&A chatbot that lets an HR team ask plain-language questions about its own report folder, with a choice of Claude or a fully local engine.
+
 ## Skills
 
 - HR operations and reporting
 - Multi-country payroll and compliance
 - Excel (including automation)
-- AI tools: Grok Bot, Claude Code
+- AI tools: Grok Bot, Claude Code, local LLMs (Ollama)
 - Python for spreadsheet work (openpyxl / pandas)
 
 ## Languages
