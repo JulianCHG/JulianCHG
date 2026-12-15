@@ -25,6 +25,9 @@ All public samples use invented data only.
 **5. [Ask Desk](https://github.com/JulianCHG/ask-desk)**
 A personal project built with AI: a local Q&A chatbot that lets an HR team ask plain-language questions about its own report folder, with a choice of Claude or a fully local engine.
 
+**6. [Work hour tracker](https://github.com/JulianCHG/hr-workhour-tracker)**
+A one-click monthly working-hours report: clocking, leave and OT files in, a weekly hours report with 55/60-hour flags, a filterable dashboard and a built-in check out.
+
 ## Skills
 
 - HR operations and reporting
