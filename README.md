@@ -28,6 +28,9 @@ A personal project built with AI: a local Q&A chatbot that lets an HR team ask p
 **6. [Work hour tracker](https://github.com/JulianCHG/hr-workhour-tracker)**
 A one-click monthly working-hours report: clocking, leave and OT files in, a weekly hours report with 55/60-hour flags, a filterable dashboard and a built-in check out.
 
+**7. [HR headcount dashboard](https://github.com/JulianCHG/hr-headcount-dashboard)**
+Turns department headcount sheets and the IDL list into the weekly DL/IDL headcount report, with vacancies, pending onboards and built-in data checks. Saves about 5 hours a week; used by the HR team today.
+
 ## Skills
 
 - HR operations and reporting
